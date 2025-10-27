@@ -1,0 +1,11 @@
+services:
+  voice-assistant:
+    build: .
+    container_name: chatgpt-voice-assistant
+    ports:
+      - "7860:7860"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    restart: unless-stopped
